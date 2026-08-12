@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "549031545100",
+    "project_id": "wemeet-456e1",
+    "storage_bucket": "wemeet-456e1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:549031545100:android:983d138a2833e8e044a129",
+        "android_client_info": {
+          "package_name": "com.wemeet"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD68ZKa41MJBvz7Nr80QzG975ztwree8eY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

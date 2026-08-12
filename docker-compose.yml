@@ -1,0 +1,19 @@
+version: "3.8"
+
+services:
+  react-native:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: rn_dev
+    ports:
+      - "8081:8081"   # Metro bundler
+      - "8097:8097"   # React DevTools (optional)
+    volumes:
+      - .:/app                          # Live code sync (hot reload)
+      - /app/node_modules               # node_modules container ke andar rahe
+    environment:
+      - REACT_NATIVE_PACKAGER_HOSTNAME=10.250.86.213   # apna IP daalo
+    stdin_open: true
+    tty: true
+    command: npx react-native start --host 0.0.0.0
